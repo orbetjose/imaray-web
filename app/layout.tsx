@@ -45,6 +45,13 @@ const poppinsFont = localFont({
   display: 'swap',
 });
 
+const amidesFont = localFont({
+  src: './fonts/Amides-Bold.ttf',
+  variable: '--font-amides-local',
+  weight: '700',
+  display: 'swap',
+});
+
 export const metadata: Metadata = {
   title: "Imaray Ulloa | Actriz, Comediante e Influencer Cubana en YouTube",
   description: "Sigue a Imaray Ulloa en YouTube: videos de comedia, vida cotidiana, sketches y contenido original de una de las actrices e influencers cubanas más populares.",
@@ -58,7 +65,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${poppinsFont.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${poppinsFont.variable} ${amidesFont.variable} antialiased`}
       >
         {children}
       </body>
