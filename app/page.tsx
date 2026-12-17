@@ -150,7 +150,7 @@ export default function Home() {
         </div>
         <Swiper
           modules={[Autoplay, Pagination]}
-          autoplay={{ delay: 5000, disableOnInteraction: false }}
+          autoplay={{ enabled: true, delay: 5000, disableOnInteraction: false }}
           loop
           pagination={{ clickable: true }}
           className="h-full w-full"
