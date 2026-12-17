@@ -60,17 +60,17 @@ const mainHeroSlide = {
 const additionalHeroSlides = [
   {
     src: "https://admin.imarayulloa.com/wp-content/uploads/2026/12/slider-03.png",
-    mobileSrc: "",
+    mobileSrc: "https://admin.imarayulloa.com/wp-content/uploads/2026/12/imaray-01.webp",
     alt: "Banner promocional 1",
   },
   {
     src: "https://admin.imarayulloa.com/wp-content/uploads/2026/12/slider-02.png",
-    mobileSrc: "",
+    mobileSrc: "https://admin.imarayulloa.com/wp-content/uploads/2026/12/imaray-02.webp",
     alt: "Banner promocional 2",
   },
   {
     src: "https://admin.imarayulloa.com/wp-content/uploads/2026/12/slider-01.png",
-    mobileSrc: "",
+    mobileSrc: "https://admin.imarayulloa.com/wp-content/uploads/2026/12/slider-01-1080.ng_.webp",
     alt: "Banner promocional 3",
   },
 ];
@@ -466,7 +466,7 @@ export default function Home() {
         </div>
       </section>
       <section
-        className="border-2  bg-contain bg-no-repeat bg-center px-6 py-12 font-sans text-white md:px-10 md:py-14"
+        className="border-2  md:bg-contain bg-cover 2xl:bg-size-[100%_100%] bg-no-repeat bg-center px-6 py-12 font-sans text-white md:px-10 md:py-14"
         style={{
           backgroundImage: liveShowsBackground
             ? `url("${liveShowsBackground}")`
@@ -476,7 +476,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <h2 className="relative mx-auto mb-16 w-fit text-center text-3xl font-bold md:mb-18 md:text-4xl">
             MIS SHOWS EN
-            <span className="absolute -right-6 -top-20 -rotate-12 font-amides text-5xl text-pink-600 md:text-[8rem] leading-0">
+            <span className="absolute md:-right-6 md:-top-20 -rotate-12 font-amides text-[5rem] right-0 -top-10 text-pink-600 md:text-[8rem] leading-0">
               vivo
             </span>
           </h2>
